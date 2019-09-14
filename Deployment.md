@@ -8,7 +8,7 @@
 
 1. `npm version [<newversion> | major | minor | patch | premajor | preminor | prepatch | prerelease]`
 2. `git push`
-3. `npm publish`
+3. `npm run build && npm publish`
 4. Create new release on Github
 
 ⚠️ **NOTE:**
